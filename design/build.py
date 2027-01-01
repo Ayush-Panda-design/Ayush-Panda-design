@@ -89,11 +89,11 @@ def hero(m):
         top = ('<div class="g" style="padding:20px 0 18px;align-items:baseline"><div style="grid-column:span 2;font-weight:600;font-size:17px;letter-spacing:-.01em">Full-Stack Developer</div>'
                '<div class="mono" style="grid-column:span 2;padding-left:10px">Issue 05, fifth semester</div><div class="mono" style="padding-left:10px">Burla, Odisha</div></div>')
         bot = ('<div class="g" style="padding:44px 0 36px"><div style="grid-column:span 3;font-size:31px;line-height:1.14;letter-spacing:-.022em;font-weight:560;padding-right:36px">I build the whole product, from the first migration to production.</div>'
-               '<div style="grid-column:span 2;padding:3px 0 0 10px;font-size:15.5px">A delivery pipeline that reviews pull requests against the spec. An inbox with an agent in it. A form builder. Live polls. All four are deployed and open to try.</div></div>')
+               '<div style="grid-column:span 2;padding:3px 0 0 10px;font-size:15.5px">A delivery pipeline that reviews pull requests against the spec. An inbox with an agent in it. A form builder. Live polls. Each one built and deployed end to end.</div></div>')
     else:
         top = ('<div style="padding:16px 0 14px"><div style="font-weight:600;font-size:18px">Full-Stack Developer</div><div class="mono" style="margin-top:4px;display:flex;justify-content:space-between"><span>Issue 05, fifth semester</span><span>Burla, Odisha</span></div></div>')
         bot = ('<div style="padding:30px 0 28px"><div style="font-size:27px;line-height:1.15;letter-spacing:-.02em;font-weight:560">I build the whole product, from the first migration to production.</div>'
-               '<div style="padding-top:16px;font-size:16px">A delivery pipeline that reviews pull requests against the spec. An inbox with an agent in it. A form builder. Live polls. All four are deployed and open to try.</div></div>')
+               '<div style="padding-top:16px;font-size:16px">A delivery pipeline that reviews pull requests against the spec. An inbox with an agent in it. A form builder. Live polls. Each one built and deployed end to end.</div></div>')
     return f'''<div class="p"><div class="in">{top}</div><div class="r" style="margin:0 var(--m)"></div>
 <div class="in"><div class="g">{row("Ayush",1)}{row("Panda",0)}</div><div style="height:3px;background:{ACCENT}"></div><div class="g">{labels}</div>{bot}</div></div>'''
 
