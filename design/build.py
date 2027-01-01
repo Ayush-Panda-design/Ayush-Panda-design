@@ -102,11 +102,11 @@ def about(m):
     txt = ["PostgreSQL or MongoDB, whichever fits the data.", "Typed contracts, auth flows, rate limits and WebSocket sync.",
            "Next.js and React, from landing page to dashboard.", "RAG, agentic review, and email and calendar copilots.",
            "Background jobs, GitHub App integrations and deploys."]
-    figs = [("4", "products in production"), ("23+", "projects built"), ("8.27", "CGPA"), ("5th", "semester of Computer Science at VSSUT, Burla")]
+    figs = [("4", "products in production"), ("23+", "projects built"), ("5th", "semester of Computer Science at VSSUT, Burla")]
     if m:
-        f = "".join(f'<div style="padding:16px 12px 14px 0"><div class="t" style="font-size:46px">{a}</div><div style="margin-top:6px;font-size:14.5px;line-height:1.35">{b}</div></div>' for a, b in figs)
+        f = "".join(f'<div style="padding:16px 12px 14px 0;{"grid-column:span 2" if i==2 else ""}"><div class="t" style="font-size:46px">{a}</div><div style="margin-top:6px;font-size:14.5px;line-height:1.35">{b}</div></div>' for i, (a, b) in enumerate(figs))
         return f'<div class="p"><div class="in" style="padding-top:8px;padding-bottom:10px"><div style="display:grid;grid-template-columns:1fr 1fr">{f}</div><div class="r" style="margin-top:8px"></div>{strip(txt).replace("strip r","strip")}</div></div>'
-    f = "".join(f'<div class="cell" style="padding-top:18px;padding-bottom:26px;{"grid-column:span 2" if i==3 else ""}"><div class="t" style="font-size:58px">{a}</div><div style="margin-top:10px;line-height:1.35;max-width:210px">{b}</div></div>' for i, (a, b) in enumerate(figs))
+    f = "".join(f'<div class="cell" style="padding-top:18px;padding-bottom:26px;{"grid-column:span 3" if i==2 else ""}"><div class="t" style="font-size:58px">{a}</div><div style="margin-top:10px;line-height:1.35;max-width:210px">{b}</div></div>' for i, (a, b) in enumerate(figs))
     return f'<div class="p"><div class="in" style="padding-top:12px"><div class="g">{f}</div>{strip(txt)}</div></div>'
 
 # ───────────────────────── projects

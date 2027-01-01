@@ -23,7 +23,7 @@
 
 I'm a Computer Science student at VSSUT, Burla, and I work across the full life of a product: modelling the data, designing the API, building the interface, wiring in the AI, and running what happens after the deploy. So far that has meant auth flows, WebSocket sync, GitHub App integrations, background job pipelines, RAG, and agents that act on real inboxes and real pull requests.
 
-<picture><source media="(max-width: 600px)" srcset="assets/about-mobile.svg"><img src="assets/about.svg" width="100%" alt="4 products in production. 23+ projects built. 8.27 CGPA. 5th semester of Computer Science at VSSUT, Burla. Data: PostgreSQL or MongoDB, whichever fits the data. API: typed contracts, auth flows, rate limits and WebSocket sync. Interface: Next.js and React. AI: RAG, agentic review, and email and calendar copilots. Delivery: background jobs, GitHub App integrations and deploys."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/about-mobile.svg"><img src="assets/about.svg" width="100%" alt="4 products in production. 23+ projects built. 5th semester of Computer Science at VSSUT, Burla. Data: PostgreSQL or MongoDB, whichever fits the data. API: typed contracts, auth flows, rate limits and WebSocket sync. Interface: Next.js and React. AI: RAG, agentic review, and email and calendar copilots. Delivery: background jobs, GitHub App integrations and deploys."></picture>
 
 ```ts
 const ayush = {
